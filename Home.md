@@ -6,4 +6,8 @@
 
 ### これはｈ3タグです。
 
+
+###診断結果の詳細
+[診断結果の詳細はこちら](Results)
+
 [こちらのサイトから遊べます](file:///C:/Users/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80/workspace/Assesement/assessment.html)
